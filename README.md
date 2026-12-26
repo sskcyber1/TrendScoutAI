@@ -117,7 +117,7 @@ NEO4J_USERNAME=neo4j
 NEO4J_PASSWORD=your_password
 ```
 
-> **Note:** The model currently in use is `qwen3-235b-a22b-instruct-2507` via `https://openai.rc.asu.edu/v1`.
+> **Note:** The model currently in use is `qwen3-235b-a22b-instruct-2507` via `https://openrouter.ai/api/v1/responses`.
 
 ---
 
