@@ -16,7 +16,7 @@ load_dotenv()
 api_key = VOYAGER_API_KEY
 client = OpenAI(
     api_key=api_key,
-    base_url="https://openrouter.ai/api/v1/responses"
+    base_url="https://openrouter.ai/api/v1"
 )
 
 # Initialize ChromaDB
