@@ -27,7 +27,7 @@ FINAL_KG_PATH = os.path.join(DATA_DIR_PROCESSED, "final_knowledge_graph.json")
 CHROMA_DB_PATH = os.path.join(DATA_DIR_PROCESSED, "chroma_db")
 
 # --- ASU VOYAGER CONFIG ---
-VOYAGER_MODEL_NAME = "qwen3-235b-a22b-instruct-2507" 
+VOYAGER_MODEL_NAME = "qwen/qwen3-235b-a22b-2507"
 VOYAGER_BASE_URL = "https://openrouter.ai/api/v1"
 VOYAGER_API_KEY = os.environ.get("VOYAGER_API_KEY", "")
 

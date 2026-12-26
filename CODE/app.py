@@ -7,7 +7,7 @@ import streamlit as st
 from dotenv import load_dotenv
 from openai import OpenAI
 import chromadb
-from config import CHROMA_DB_PATH, VOYAGER_API_KEY, EXPECTED_SOURCES
+from config import CHROMA_DB_PATH, VOYAGER_API_KEY, VOYAGER_MODEL_NAME, EXPECTED_SOURCES
 
 # Load environment variables
 load_dotenv()
@@ -106,7 +106,7 @@ def get_rag_response(user_query):
         ]
         
         response = client.chat.completions.create(
-            model="qwen3-235b-a22b-instruct-2507",
+            model=VOYAGER_MODEL_NAME,
             messages=messages
         )
         

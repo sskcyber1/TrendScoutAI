@@ -4,7 +4,7 @@ import jellyfish
 from openai import OpenAI
 from dotenv import load_dotenv
 
-from config import EXTRACTED_KNOWLEDGE_PATH, FINAL_KG_PATH, VOYAGER_API_KEY, VOYAGER_BASE_URL
+from config import EXTRACTED_KNOWLEDGE_PATH, FINAL_KG_PATH, VOYAGER_API_KEY, VOYAGER_BASE_URL, VOYAGER_MODEL_NAME
 
 INPUT_FILE = EXTRACTED_KNOWLEDGE_PATH
 OUTPUT_FILE = FINAL_KG_PATH
@@ -55,7 +55,7 @@ Entity Pairs:
 
         try:
             response = client.chat.completions.create(
-                model="qwen3-235b-a22b-instruct-2507",
+                model=VOYAGER_MODEL_NAME,
                 messages=[{"role": "user", "content": prompt}],
                 temperature=0.0,
                 response_format={"type": "json_object"}
