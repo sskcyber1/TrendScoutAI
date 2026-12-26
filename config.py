@@ -28,7 +28,7 @@ CHROMA_DB_PATH = os.path.join(DATA_DIR_PROCESSED, "chroma_db")
 
 # --- ASU VOYAGER CONFIG ---
 VOYAGER_MODEL_NAME = "qwen3-235b-a22b-instruct-2507" 
-VOYAGER_BASE_URL = "https://openai.rc.asu.edu/v1"
+VOYAGER_BASE_URL = "https://openrouter.ai/api/v1/responses"
 VOYAGER_API_KEY = os.environ.get("VOYAGER_API_KEY", "")
 
 # --- NEO4J CONFIG ---
